@@ -1,0 +1,104 @@
+:root {
+    --Lilas-escuro: #673AB7;
+    --Lilas-claro: #9575CD;
+    --Branco: #ffffff;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+* {
+    font-family: "Shadows Into Light", cursive;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: var(--Lilas-claro);
+}
+
+main {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 3px solid var(--Lilas-escuro);
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.formulario {
+    background-color: #fff;
+    padding: 30px;
+    width: 500px;
+    max-width: 480px; /* Limita no desktop */
+    border-radius: 5px;
+}
+
+.formulario-botao {
+    background-color: var(--Lilas-escuro);
+    color: var(--Branco);
+    border: none;
+    padding: 10px;
+    width: 100%; /* sempre ocupar toda a largura do formulário */
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--Lilas-escuro);
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .formulario {
+        padding: 20px;
+        width: 100%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 425px) {
+    body {
+        padding: 10px;
+    }
+
+    .formulario {
+        padding: 15px;
+        width: 100%;
+
+    }
+
+    .formulario-botao {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    input, select {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
